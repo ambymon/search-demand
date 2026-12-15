@@ -1,0 +1,12 @@
+{
+  "lang": "tr",
+  "note": "Омоніми, знайдені живими прогонами. Кожен запис — з поміткою, де знайдений і скільки фальшивого обсягу дав.",
+  "patterns": [
+    {
+      "pattern": "\\bfinal\\b|vize notu|vize sınav|vize ortalama|ara sınav|\\bbüt\\b",
+      "why": "«vize» турецькою — ще й проміжний іспит у виші (vize/final). `vize final hesaplama` = 40 500 обсягу, нуль стосунку до віз",
+      "found": "живий прогін, фаза B",
+      "false_volume": 45000
+    }
+  ]
+}

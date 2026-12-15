@@ -1,0 +1,25 @@
+{
+  "_comment": "Invented example of a theme map for `measure --themes`: pains around working at a desk at home (US, English). Each query goes to the first theme whose regular expression matches it (case-insensitive); the rest land in an 'other' bucket. Write a new map for every market and job; there is no default.",
+  "themes": [
+    {
+      "name": "BACK AND NECK PAIN",
+      "pattern": "back pain|lower back|neck pain|shoulder pain|posture|hunch"
+    },
+    {
+      "name": "WRIST AND HAND PAIN",
+      "pattern": "wrist|carpal tunnel|hand pain|finger pain|mouse arm"
+    },
+    {
+      "name": "SITTING TOO LONG",
+      "pattern": "sitting all day|sitting too long|sedentary|standing desk|under desk treadmill|walking pad"
+    },
+    {
+      "name": "PRICE",
+      "pattern": "\\bcheap|price|cost|budget|under \\$?\\d+|worth it"
+    },
+    {
+      "name": "SETUP AND SPACE",
+      "pattern": "small space|small apartment|corner desk|setup|cable management|desk height"
+    }
+  ]
+}

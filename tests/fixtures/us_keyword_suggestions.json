@@ -1,0 +1,431 @@
+{
+ "cost": 0.1,
+ "tasks": [
+  {
+   "data": {
+    "api": "dataforseo_labs",
+    "function": "keyword_suggestions",
+    "se_type": "google",
+    "keyword": "urolithin",
+    "location_code": 2840,
+    "language_code": "en",
+    "limit": 1000
+   },
+   "result": [
+    {
+     "seed_keyword": "urolithin",
+     "items": [
+      {
+       "se_type": "google",
+       "keyword": "urolithin a",
+       "location_code": 2840,
+       "language_code": "en",
+       "keyword_info": {
+        "se_type": "google",
+        "last_updated_time": "2026-11-19 01:22:09 +00:00",
+        "competition": 1,
+        "competition_level": "HIGH",
+        "cpc": 5.79,
+        "search_volume": 40500,
+        "low_top_of_page_bid": 0.95,
+        "high_top_of_page_bid": 5.38,
+        "categories": [
+         10011,
+         10085,
+         10463
+        ],
+        "monthly_searches": [
+         {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 74000
+         },
+         {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 40500
+         },
+         {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 33100
+         },
+         {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 22200
+         },
+         {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 33100
+         }
+        ],
+        "search_volume_trend": {
+         "monthly": 49,
+         "quarterly": 49,
+         "yearly": 233
+        }
+       },
+       "search_intent_info": {
+        "se_type": "google",
+        "main_intent": "informational",
+        "foreign_intent": null,
+        "last_updated_time": "2026-04-29 22:49:16 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword": "urolithin-a",
+       "location_code": 2840,
+       "language_code": "en",
+       "keyword_info": {
+        "se_type": "google",
+        "last_updated_time": "2026-11-21 07:40:33 +00:00",
+        "competition": 1,
+        "competition_level": "HIGH",
+        "cpc": 5.79,
+        "search_volume": 40500,
+        "low_top_of_page_bid": 0.95,
+        "high_top_of_page_bid": 5.38,
+        "categories": [
+         10011,
+         10085,
+         10089,
+         10463,
+         11773
+        ],
+        "monthly_searches": [
+         {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 74000
+         },
+         {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 49500
+         },
+         {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 40500
+         },
+         {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 33100
+         },
+         {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 33100
+         },
+         {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 22200
+         },
+         {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 33100
+         }
+        ],
+        "search_volume_trend": {
+         "monthly": 49,
+         "quarterly": 49,
+         "yearly": 233
+        }
+       },
+       "search_intent_info": {
+        "se_type": "google",
+        "main_intent": "informational",
+        "foreign_intent": null,
+        "last_updated_time": "2026-11-07 14:29:29 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword": "urolithin a supplements",
+       "location_code": 2840,
+       "language_code": "en",
+       "keyword_info": {
+        "se_type": "google",
+        "last_updated_time": "2026-11-13 17:24:38 +00:00",
+        "competition": 1,
+        "competition_level": "HIGH",
+        "cpc": 6.34,
+        "search_volume": 22200,
+        "low_top_of_page_bid": 0.95,
+        "high_top_of_page_bid": 5.59,
+        "categories": [
+         10011,
+         10089,
+         11772,
+         12927
+        ],
+        "monthly_searches": [
+         {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+         },
+         {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 27100
+         },
+         {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 18100
+         },
+         {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 14800
+         },
+         {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 18100
+         },
+         {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 14800
+         },
+         {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 27100
+         }
+        ],
+        "search_volume_trend": {
+         "monthly": 23,
+         "quarterly": 0,
+         "yearly": 124
+        }
+       },
+       "search_intent_info": {
+        "se_type": "google",
+        "main_intent": "transactional",
+        "foreign_intent": null,
+        "last_updated_time": "2026-04-30 00:40:03 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword": "urolithin a supplement",
+       "location_code": 2840,
+       "language_code": "en",
+       "keyword_info": {
+        "se_type": "google",
+        "last_updated_time": "2026-11-23 06:44:39 +00:00",
+        "competition": 1,
+        "competition_level": "HIGH",
+        "cpc": 6.34,
+        "search_volume": 22200,
+        "low_top_of_page_bid": 0.95,
+        "high_top_of_page_bid": 5.59,
+        "categories": [
+         10011,
+         10089,
+         11772,
+         12927
+        ],
+        "monthly_searches": [
+         {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+         },
+         {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 27100
+         },
+         {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 18100
+         },
+         {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 22200
+         },
+         {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 14800
+         },
+         {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 18100
+         },
+         {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 14800
+         },
+         {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 27100
+         }
+        ],
+        "search_volume_trend": {
+         "monthly": 23,
+         "quarterly": 0,
+         "yearly": 124
+        }
+       },
+       "search_intent_info": {
+        "se_type": "google",
+        "main_intent": "transactional",
+        "foreign_intent": null,
+        "last_updated_time": "2026-04-30 00:23:37 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword": "urolithin a for dogs",
+       "location_code": 2840,
+       "language_code": "en",
+       "keyword_info": {
+        "se_type": "google",
+        "last_updated_time": "2026-11-19 01:22:09 +00:00",
+        "competition": 1,
+        "competition_level": "HIGH",
+        "cpc": 5.79,
+        "search_volume": null,
+        "low_top_of_page_bid": 0.95,
+        "high_top_of_page_bid": 5.38,
+        "categories": [
+         10011,
+         10085,
+         10463
+        ],
+        "monthly_searches": null,
+        "search_volume_trend": {
+         "monthly": 49,
+         "quarterly": 49,
+         "yearly": 233
+        }
+       },
+       "search_intent_info": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

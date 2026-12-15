@@ -1,0 +1,6 @@
+{
+  "_note": "Бренд → усі домени, під якими він рекламувався в Ads Transparency. Старий домен = неповна картина. Записи нижче — вигадані приклади. Дописувати, коли бренд переїжджає.",
+  "brand-a": {"name": "Brand A", "domains": ["brand-a.example", "brand-a-old.example"]},
+  "brand-b": {"name": "Brand B", "domains": ["brand-b.example"]},
+  "brand-c": {"name": "Brand C", "domains": ["brand-c.example"]}
+}

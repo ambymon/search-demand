@@ -1,0 +1,357 @@
+{
+ "version": "0.1.20261117",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "9.3734 sec.",
+ "cost": 0.002,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "01010005-0000-0005-0000-aaaaaaaaaaa5",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "9.2856 sec.",
+   "cost": 0.002,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "serp",
+    "google",
+    "organic",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "serp",
+    "function": "live",
+    "se": "google",
+    "se_type": "organic",
+    "keyword": "buy nmn",
+    "location_code": 2840,
+    "language_code": "en",
+    "device": "desktop",
+    "depth": 10,
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "buy nmn",
+     "type": "organic",
+     "se_domain": "google.com",
+     "location_code": 2840,
+     "language_code": "en",
+     "check_url": "https://www.google.com/search?q=buy%20nmn&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+     "datetime": "2030-01-01 00:00:00 +00:00",
+     "spell": null,
+     "refinement_chips": null,
+     "item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "shopping"
+     ],
+     "se_results_count": 74,
+     "pages_count": 1,
+     "items_count": 12,
+     "items": [
+      {
+       "type": "ai_overview",
+       "rank_group": 1,
+       "rank_absolute": 1
+      },
+      {
+       "type": "organic",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Pure Nmn Capsules",
+       "url": "https://google.com/goto?url=CAESegHEIkXXJjQDkts2gIVi-01yRS-DeZEuGu7gw2dgPz0qID0sjd5CyfDeRMu02itJzcjdwSWYFh7_l2SzLy9-jKIzK-HrnmutYG1xmwyKVVuavM9VQ6Gr-NSoIyShkh97KQrbDG1ycuP9jxFpYFNxNUG65-OLtvYC-ZvB&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.amazon.com › pure-nmn-capsules › k=pure...",
+       "checks": null,
+       "description": "NMN Supplement 500mg - Pure Organic NAD Supplement … 90 Count (Pack of 1) Price $5 – $205+ All Prices Up to $10",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 2,
+       "rank_absolute": 4,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Nutri Supplements NAD+ NMN Products",
+       "url": "https://google.com/goto?url=CAESlgEBxCJF12IaB-AAMW-9_Pfg4qxfEv2j2cTznaBgo7pf0WCC7eTwkjtzEep59OgV70IGo_FpzW03sDRJHmGv89BCRqTHio9BkbBD9J17xjImIssTse6f9KMyygF6Kul0kX5aOyxAUfDc5TWAnYg1kTJyBjh0DigPoHHbNT8aCm32944EjxKtbhPI9tVz1fYM4ytAm0X15Ew&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.vitaminshoppe.com › ... › Supplements",
+       "checks": [
+        "is_image"
+       ],
+       "description": "Buy Nutri Supplements NAD+ NMN products online, find the latest promotions and read reviews at The Vitamin Shoppe. Free shipping for orders over $35 plus ...",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 3,
+       "rank_absolute": 5,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Brand F: where to buy NMN",
+       "url": "https://google.com/goto?url=CAESrwEBxCJF19gkNPKfMvkKv8xlUdFw10UyIIzdYJm33v5QG9ErSMKYdn-4JY8anBLA8iGjfcAfB7uQg7k_AdDUiuOOOySipc-Mc0TeWRz9AhPuFphfBOY7tL0Z27tjaOFzJNiWbJUa5cRsKRUfOy0krDW-fbPq5XpSZ1wqnRlUtsjFhrsEfCfg4ekdN-qPge5Ls5WrRd1insoQBbvO-EpdCJPlx-peWVpxOQi3vWoG6M8X&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://brand-f.example › Guides",
+       "checks": [
+        "is_image"
+       ],
+       "description": "Brand F guide to buying NMN online and in stores ...",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 4,
+       "rank_absolute": 6,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "NMN",
+       "url": "https://google.com/goto?url=CAESZQHEIkXX2-fZcgKmx3i_1niq_l-bSzAg3-JmY8i-zyYD7_8FiQG1R21wnt6s6K3EnlOUVbXhVLfkUOws6ZaX3fYMVmNZo1yUUBK8Sd81bkDgaOoeeieaYdJgxG7QBN1HPfvISaXp&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.amazon.com › NMN › k=NMN",
+       "checks": null,
+       "description": "Shop NMN and NAD+ supplements in various strengths and formulations, from pure capsules to advanced multi-ingredient blends for your wellness routine.",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 5,
+       "rank_absolute": 7,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Esmond Natural: NMN Plus (Changes The Way You Age",
+       "url": "https://google.com/goto?url=CAESYQHEIkXXj8a8uXykcd6v3FD-wm3FQCqI9jJtpJsxgJdYwnT33IhQIuBn5YZuB8YAcM3MLuQBhb5dL3O85I0G3dtxl99P_Wo6OH2HTrCYKItxoQPgy3WFp5QiszW_xqkqY30&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.amazon.com › clp",
+       "checks": [
+        "is_image"
+       ],
+       "description": "Buy Esmond Natural: NMN Plus 300mg NMN+30mg Trans Resveratrol, Made in USA - 330mg, 60 Tablets Click to see price Buy … 1000mg Per Serving, 120 Veggie Capsules ...",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 6,
+       "rank_absolute": 8,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "NMN Supplement Ultra High Strength Stabilized ... - Walmart",
+       "url": "https://google.com/goto?url=CAES0AEBxCJF10SEwQvEQpAr1KfPeSu6QihFvpLAR6CwA8X3Wa0eJZpCJDF7hEMQsAKnvIpFO4dLR8sZXLPg_61yPsABOqJgWH5jF4_QARztXAWGIJlwcucuEVCwS2V9wbwXKbskDa8NSNt7J2F732iR0_-kyxNK4CXGcDorvvUdBjri5Vkkb4y2ZAjDJLEpIcXW1hQ3NrqDlFqj4e46ioVVw2AZ7yvsuyQudoanOqxH7ACwkXGAVDVKooJFthcxLi5hQfbtWkVMm-U1daU6HblD7agb&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.walmart.com › NMN-Supplement-Ultra-Hi...",
+       "checks": [
+        "is_image"
+       ],
+       "description": "Buy NMN Supplement Ultra High Strength Stabilized Nicotinamide Mononucleotide 500mg Per Capsule at Walmart.com. Vegan and Allergy-Free,",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 7,
+       "rank_absolute": 9,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Superior Source NMN (Nicotinamide Mononucleotide)",
+       "url": "https://google.com/goto?url=CAESxQEBxCJF1wVeXd90wLLNLYPk1b18t1KHPvbE1tRUoZ5e1A5zCM4P0X5p0ye1EVKuUkGtKKdyYaIaqfbp43oBgq4yjNmhPkYnfU3MIOvd4X-q0vDXrHejAxFjBHeiJDhicbUrZEZnu0ByFR73WwKFzUoyHawpjdmX0uDuKeRo99ki-mjQe1uet54VAxIf2fgc8DAwAu0-MKiK69lKK9cNpmMFKrU2SeDWFG8Ia-_7qmEnYXIE52wGweX_xG_hi0FZ67yFK37QKA&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.iherb.com › superior-source › nmn-nicotina...",
+       "checks": null,
+       "description": "Pure NMN, 60 Instant Dissolve Tablets + More (606) 20% off code: BFCMSALE30 $29.79 ($0.50/serving) Subscription:$26.81(10% off)",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 8,
+       "rank_absolute": 10,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Puriva NMN Powder (Nicotinamide mononucleotide) NAD+ ...",
+       "url": "https://google.com/goto?url=CAESYQHEIkXXERM2I-ZGzpHarK3FQRzgSwEtvZ6RPqo0H8iF6mY2afRmRxjknAR9ZplH4fFnuFyjEKkRDMr3EIgsFhOXhYGzrl-05DoRbR9hfsOTHtm5zTdbsRf7NHjWioRipqk&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.amazon.com › clp",
+       "checks": null,
+       "description": "Buy Puriva NMN Powder (Nicotinamide mononucleotide) NAD+ Precursor, 100 Grams, Includes Scoop on Amazon.com ✓ FREE SHIPPING on qualified orders.",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 9,
+       "rank_absolute": 11,
+       "page": 1,
+       "position": "left",
+       "domain": "google.com",
+       "title": "Nmn B-nicotinamide Mononucleotide",
+       "url": "https://google.com/goto?url=CAESmgEBxCJF1y1-WB6gB1RDbtalvM9SgA9O93u4_BI_IHDrCOgJIrpdOTULjrgGWSL2_zfjD0sQk6NsaFPlqOnj0EzytaoD5lTBMCNotnyaPXY3TBdE4_bc8yfDy88TKJ422GaG8Hm1HxgraojYCGJcKcPB_MXXJUnw7Hr_e0tElVTrmm2mrpVTZSNFVog35mrA-xTJ87cuHoUCyIj3&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.amazon.com › nmn-b-nicotinamide-monon...",
+       "checks": null,
+       "description": "NMN Supplement 1000mg Pure Organic – Premium Nicotinamide Mononucleotide, Resveratrol, Supports Cellular Energy, NAD+ Levels & Healthy Aging, ... Read more",
+       "extended_people_also_search": null,
+       "related_result": null
+      },
+      {
+       "type": "shopping",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "page": 1,
+       "position": "right",
+       "title": "Sponsored products",
+       "items": [
+        {
+         "type": "shopping_element",
+         "title": "Brand G NMN capsules, 60 count",
+         "price": {
+          "current": 50,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$50.00"
+         },
+         "source": "Brand G",
+         "description": "By 1/3",
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAESeAHEIkXXtAeZJxz6qN-IG5Y1YtXdp3efbsbC1B_QnJzew5OagN7YFw40tMAC0D919d4gEBsrsTBxG4iXj3x5_S9E9F4ogU5RVIKVe18yJg60RgsO2XiJfwRVJTGD8HrqNHu1ZVHeZhE0n_wGs9SDUEoROPetXc6uqA&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": null
+        },
+        {
+         "type": "shopping_element",
+         "title": "Brand H NMN supplement",
+         "price": {
+          "current": 19.99,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$19.99"
+         },
+         "source": "Brand H",
+         "description": "Free by 1/6",
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAES8AEBxCJF10QRNt6C-9RgbVYkab0jvHH9bageKnRBZlNBL_dge89k1MyhS0wp-CmnbUkveHHcL24PDeBEfAyON8Ntd4Jai3zm_nloGFu1i8NoDV2wX8ieEch5apJamsvAp89sBBW2ExkdI6UL8GHeYVuVp9YDu2gqmtJxLjXy2Tn0ioLFvVzg-XZui2Nj_JCA0vRsybgvtlW5DisCnMXS_PJWSRLuq5XktgPEmrWIqpNHmRmswqOXtT-sf06e0oJbKaAui4-T-jAfsJ93DfHsL0Rt7KMtejQBtc348M82d2U4sX8zhNWWWPUHoqbWqZTX7RM&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": null
+        },
+        {
+         "type": "shopping_element",
+         "title": "NAD+",
+         "price": {
+          "current": 68.88,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$68.88"
+         },
+         "source": "fortcore.us",
+         "description": "By 1/6",
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAES5wEBxCJF132TieKuo5lNOcESrDun9fSz3tZdUFzPxSXOzgQd5hzODrdvcOYU6-76HUlCaJ3wotCxiG64_PsHp9z0B-h99NGWlRiLdULIBKxA4fdr6J4SIjaok2BbFo66c4HpjFSvcbWpija5qNteE2kIdrN2dozS5Vm2_-aRy1n9y5JOiHMR6QCAYB6gIf9NCiqFBYEPqqGPVsCZT-IxUH-sTbvb7FjNyWBcVyACJm6_g_Wb23JrtIv86nOKqZGUiPSKQ5M9FowIRIRvTfenrkOf_E_vuFpJUQCowQsyDP6uZkgaP-237eY&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": null
+        },
+        {
+         "type": "shopping_element",
+         "title": "Brand D softgels, 60 count",
+         "price": {
+          "current": 99,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$99.00"
+         },
+         "source": "Brand D",
+         "description": null,
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAESdQHEIkXXLBcqSHRyBXEYQghc3rbnMZAJDuOcrkuTUMuoJNBbicgqdTKhgO8nt-Lq6lgJieUC-i0lHvP8ILJhsXPH53Like4bcPLdr_XtLcdSKFmESFYuQSqMURA_FI5rmachw8uBLtVgp6Gm3n8Pmlggho_qQQ&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.7,
+          "votes_count": 132,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "shopping_element",
+         "title": "Compounded NAD+ Injections | Noom NAD+ Program",
+         "price": {
+          "current": 79,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$79.00"
+         },
+         "source": "Noom",
+         "description": "Free by 1/11",
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAESWQHEIkXXKV0P0GA3vDHOLxmSGK9r-Tz83_Q9tm-A4SrVap2O6HAbPt6hfhmIhaijKjI793CKAXqkJKdLKyGZ6ZzNb9woImUBhFkR-UMogljPrhrM-ddCdu5y&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": null
+        },
+        {
+         "type": "shopping_element",
+         "title": "Boost NAD+ Levels, 60 Caps: Energy, Aging Support - Nicotinamide Riboside & Pterostilbene - Cellular Health Supplement. Basis by Elysium Health",
+         "price": {
+          "current": 65,
+          "regular": null,
+          "max_value": null,
+          "currency": "USD",
+          "is_price_range": false,
+          "displayed_price": "$65.00"
+         },
+         "source": "Elysium Health",
+         "description": null,
+         "marketplace": null,
+         "marketplace_url": null,
+         "url": "https://google.com/goto?url=CAES8wEBxCJF13XDh71hDpoVzPELwvVBmQg3o4lOdu-Nw9coNUAISDVdUaVOPR_NM8HP-I4vr8W9t9mtRQJ5TjmIDuaQzSSQ8fSPhDH-ggfa0kEcvd-4DwvRcrw3LAgOku-pfd2F_JH32llg03d4BuVPu3Jw6KlUcKhwA0tK0zyNIKuoBgSCeYuEqDV1BjANTkbM9BUWh3yH8i6Hp0S-9W3W80QOTnet0xjy3HTD_cp6JBdrcDvd5lymVKW35As2RjWb4V30XS0k8m-Wmer9J304Lk-w7Sl_IWOnyfk0Tm8e8VBqJ4VlZM0p3C7l2H2uBQ4tBjtEeEQ&gsessionid=oRNjUBWpkt3MNrrRA1Ur3MJ5X8HLuQYTb5c8z6rGQoIRInvE80Dd0Q",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.3,
+          "votes_count": 1000,
+          "rating_max": 5
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "_comment": "Карта тем болю одного дослідження. Приклад формату для --themes; НЕ дефолт для інших ніш.",
+  "themes": [
+    {
+      "name": "ЗАПИС (randevu)",
+      "pattern": "randevu|appointment|запис"
+    },
+    {
+      "name": "ВАРТІСТЬ (ücret/fiyat)",
+      "pattern": "ücret|fiyat|harç|ne kadar|kaç para|fee|cost|price"
+    },
+    {
+      "name": "СТАТУС / ТРЕКІНГ",
+      "pattern": "takip|sorgula|nerede|durum|status|track"
+    },
+    {
+      "name": "ВІДМОВА",
+      "pattern": "\\bred\\b|reddi|ret\\b|itiraz|madde|refus|reject"
+    },
+    {
+      "name": "ДОКУМЕНТИ / ДОСЬЄ",
+      "pattern": "evrak|belge|dosya|form|document"
+    },
+    {
+      "name": "СТРОК / ОЧІКУВАННЯ",
+      "pattern": "süre|bekleme|kaç gün|ne zaman|processing time"
+    }
+  ]
+}
